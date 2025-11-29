@@ -1,0 +1,569 @@
+# Copyright (C) 2024 Son Marketing
+# This file is distributed under the same license as the SMKT Meta Tracking plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: SMKT Meta Tracking 1.0.0\n"
+"Report-Msgid-Bugs-To: https://sonmarketing.vn\n"
+"POT-Creation-Date: 2024-11-29 00:00+0700\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2024-MO-DA HO:MI+ZONE\n"
+"Last-Translator: Son Marketing <contact@sonmarketing.vn>\n"
+"Language-Team: Vietnamese <contact@sonmarketing.vn>\n"
+
+#: admin/class-smkt-admin.php
+msgid "Meta Tracking"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Settings"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Report"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Conversion Funnel"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Test Event"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Settings saved."
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "API Configuration"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Pixel ID"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Meta Pixel ID (find in Events Manager)"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Access Token"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Token to send CAPI (create in Events Manager > Settings)"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Test Event Code"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Test event code (leave empty if not testing)"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Tracking Methods"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Enable"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Pixel (Client-side)"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Conversions API (Server-side)"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Events Configuration"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Events"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "all pages"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "product page"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "add to cart / buy now"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "order completed - default"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "checkout step - optional"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "On order completion"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Send InitiateCheckout instead of Purchase"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "ViewContent Conditions"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "ViewContent is only sent when user meets both conditions"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Minimum scroll"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Percentage of page scrolled"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Minimum time"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "seconds"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Time spent on page"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Advanced Settings"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Dedupe Window"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Event deduplication time (default: 3600 seconds = 1 hour)"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Currency"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Default follows WooCommerce setting. Select to override."
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Debug Mode"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Enable debug mode (write logs)"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Queue Settings (Non-blocking)"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Queue helps send CAPI without blocking the website, improving load speed"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Enable Queue"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Use WP Cron queue for CAPI"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Batch Size"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Number of events processed per cron run"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Retries"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Number of retry attempts when sending fails (0 = no retry)"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Queue Status"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Pending"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Processing"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Completed"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Waiting retry"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Failed"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Process queue now"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Bot/Crawler Filter"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Exclude bots and crawlers to avoid sending junk events"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Filter Bots"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Automatically detect and exclude bots"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Check IP"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Check IP from data center/cloud (may block incorrectly)"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Block Statistics"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Total blocked"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Last blocked"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Save settings"
+msgstr ""
+
+#: admin/class-smkt-admin.php - Report Page
+msgid "Events Report"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Filter"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Copy link"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Quick select"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Today"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Yesterday"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "7 days"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "30 days"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "This month"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Last month"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "From date"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "To date"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Event type"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "All"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Overview Statistics"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Event"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Total"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Pixel sent"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "CAPI sent"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Match rate"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "No data yet"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Chart over time"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "No data to display chart"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Recent Events"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "50 most recent events"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Time"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "URL"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Export Data"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Export CSV"
+msgstr ""
+
+#: admin/class-smkt-admin.php - Funnel Page
+msgid "Conversion Funnel"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Product"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "All products"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Category"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "All categories"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "View funnel"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Total PageView"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Orders"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Overall conversion rate"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Funnel Chart"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Page view"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "View product"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Add to cart"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Purchase"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "events"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "from previous step"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "dropped off"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Analysis & Suggestions"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "How to read conversion funnel"
+msgstr ""
+
+#: admin/class-smkt-admin.php - Test Page
+msgid "Test Events"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Send Test Event"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Select Event"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Method"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Pixel (Browser)"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "CAPI (Server)"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Select product (optional)"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Search and select product"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Type product name or ID to search"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Result"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Test Instructions"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Check CAPI Connection"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Check connection"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Testing..."
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Success!"
+msgstr ""
+
+#: admin/class-smkt-admin.php
+msgid "Error occurred"
+msgstr ""
+
+#: Intro Banner
+msgid "SMKT - Advanced Meta Conversion Tracking"
+msgstr ""
+
+#: Intro Banner
+msgid "Built by"
+msgstr ""
+
+#: Intro Banner
+msgid "View our Ads and Online Marketing courses"
+msgstr ""
+
+#: Intro Banner
+msgid "Offer"
+msgstr ""
+
+#: Intro Banner
+msgid "Enter code"
+msgstr ""
+
+#: Intro Banner
+msgid "to get"
+msgstr ""
+
+#: Intro Banner
+msgid "off when purchasing courses this month!"
+msgstr ""
+
+#: Intro Banner
+msgid "View courses"
+msgstr ""
+
+#: Intro Banner
+msgid "Hide notification"
+msgstr ""
+
+#: Intro Banner
+msgid "Copy code"
+msgstr ""

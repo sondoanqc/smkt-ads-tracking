@@ -1,0 +1,627 @@
+# English translations for SMKT Meta Tracking plugin.
+# Copyright (C) 2024 Son Marketing
+# This file is distributed under the same license as the SMKT Meta Tracking package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: SMKT Meta Tracking 1.0.0\n"
+"Report-Msgid-Bugs-To: https://sonmarketing.asia\n"
+"POT-Creation-Date: 2024-01-01 00:00+0700\n"
+"PO-Revision-Date: 2024-01-01 00:00+0700\n"
+"Last-Translator: Son Marketing <info@sonmarketing.asia>\n"
+"Language-Team: English <info@sonmarketing.asia>\n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: smkt-meta-tracking.php
+msgid "Meta Tracking"
+msgstr "Meta Tracking"
+
+#: admin/class-smkt-admin.php
+msgid "Cài đặt"
+msgstr "Settings"
+
+#: admin/class-smkt-admin.php
+msgid "Báo cáo"
+msgstr "Reports"
+
+#: admin/class-smkt-admin.php
+msgid "Phễu chuyển đổi"
+msgstr "Conversion Funnel"
+
+#: admin/class-smkt-admin.php
+msgid "Test Event"
+msgstr "Test Event"
+
+#. Settings Page - API Configuration
+#: admin/class-smkt-admin.php
+msgid "Cấu hình API"
+msgstr "API Configuration"
+
+#: admin/class-smkt-admin.php
+msgid "Pixel ID"
+msgstr "Pixel ID"
+
+#: admin/class-smkt-admin.php
+msgid "Nhập Facebook Pixel ID của bạn"
+msgstr "Enter your Facebook Pixel ID"
+
+#: admin/class-smkt-admin.php
+msgid "Access Token"
+msgstr "Access Token"
+
+#: admin/class-smkt-admin.php
+msgid "Token để gửi events qua CAPI"
+msgstr "Token for sending events via CAPI"
+
+#: admin/class-smkt-admin.php
+msgid "Test Event Code"
+msgstr "Test Event Code"
+
+#: admin/class-smkt-admin.php
+msgid "Mã test event từ Events Manager (để trống nếu không test)"
+msgstr "Test event code from Events Manager (leave empty if not testing)"
+
+#. Settings Page - Events Configuration
+#: admin/class-smkt-admin.php
+msgid "Cấu hình Events"
+msgstr "Events Configuration"
+
+#: admin/class-smkt-admin.php
+msgid "Bật PageView"
+msgstr "Enable PageView"
+
+#: admin/class-smkt-admin.php
+msgid "Gửi sự kiện PageView trên tất cả các trang"
+msgstr "Send PageView event on all pages"
+
+#: admin/class-smkt-admin.php
+msgid "Bật ViewContent"
+msgstr "Enable ViewContent"
+
+#: admin/class-smkt-admin.php
+msgid "Gửi sự kiện ViewContent khi xem sản phẩm"
+msgstr "Send ViewContent event when viewing product"
+
+#: admin/class-smkt-admin.php
+msgid "Bật AddToCart"
+msgstr "Enable AddToCart"
+
+#: admin/class-smkt-admin.php
+msgid "Gửi sự kiện AddToCart khi thêm vào giỏ"
+msgstr "Send AddToCart event when adding to cart"
+
+#: admin/class-smkt-admin.php
+msgid "Bật InitiateCheckout"
+msgstr "Enable InitiateCheckout"
+
+#: admin/class-smkt-admin.php
+msgid "Gửi sự kiện khi vào trang thanh toán"
+msgstr "Send event when entering checkout page"
+
+#: admin/class-smkt-admin.php
+msgid "Bật Purchase"
+msgstr "Enable Purchase"
+
+#: admin/class-smkt-admin.php
+msgid "Gửi sự kiện Purchase khi hoàn tất đơn hàng"
+msgstr "Send Purchase event when order is completed"
+
+#: admin/class-smkt-admin.php
+msgid "Sự kiện khi thanh toán thành công"
+msgstr "Event on successful payment"
+
+#: admin/class-smkt-admin.php
+msgid "Chọn sự kiện gửi về Meta khi khách hoàn tất thanh toán"
+msgstr "Select event to send to Meta when customer completes payment"
+
+#. Settings Page - ViewContent Conditions
+#: admin/class-smkt-admin.php
+msgid "Điều kiện ViewContent"
+msgstr "ViewContent Conditions"
+
+#: admin/class-smkt-admin.php
+msgid "Thời gian trên trang (giây)"
+msgstr "Time on page (seconds)"
+
+#: admin/class-smkt-admin.php
+msgid "Số giây người dùng cần ở trên trang trước khi gửi ViewContent"
+msgstr "Seconds user needs to stay on page before sending ViewContent"
+
+#: admin/class-smkt-admin.php
+msgid "Phần trăm scroll"
+msgstr "Scroll percentage"
+
+#: admin/class-smkt-admin.php
+msgid "Phần trăm trang cần scroll trước khi gửi ViewContent (0-100)"
+msgstr "Percentage of page to scroll before sending ViewContent (0-100)"
+
+#. Settings Page - Other Settings
+#: admin/class-smkt-admin.php
+msgid "Cài đặt khác"
+msgstr "Other Settings"
+
+#: admin/class-smkt-admin.php
+msgid "Loại tiền tệ"
+msgstr "Currency"
+
+#: admin/class-smkt-admin.php
+msgid "Mặc định theo WooCommerce"
+msgstr "Default from WooCommerce"
+
+#: admin/class-smkt-admin.php
+msgid "Chọn loại tiền tệ cho các sự kiện"
+msgstr "Select currency for events"
+
+#: admin/class-smkt-admin.php
+msgid "Bật Deduplication"
+msgstr "Enable Deduplication"
+
+#: admin/class-smkt-admin.php
+msgid "Sử dụng Event ID để tránh đếm trùng giữa Pixel và CAPI"
+msgstr "Use Event ID to avoid duplicate counting between Pixel and CAPI"
+
+#: admin/class-smkt-admin.php
+msgid "Bật Retry"
+msgstr "Enable Retry"
+
+#: admin/class-smkt-admin.php
+msgid "Tự động gửi lại nếu CAPI gặp lỗi"
+msgstr "Automatically resend if CAPI encounters error"
+
+#: admin/class-smkt-admin.php
+msgid "Số lần thử lại tối đa"
+msgstr "Maximum retry attempts"
+
+#: admin/class-smkt-admin.php
+msgid "Số lần tối đa hệ thống sẽ thử gửi lại event"
+msgstr "Maximum times system will attempt to resend event"
+
+#. Settings Page - Queue Settings
+#: admin/class-smkt-admin.php
+msgid "Cài đặt Queue"
+msgstr "Queue Settings"
+
+#: admin/class-smkt-admin.php
+msgid "Bật Queue (gửi bất đồng bộ)"
+msgstr "Enable Queue (async sending)"
+
+#: admin/class-smkt-admin.php
+msgid "Gửi events qua background job để tăng tốc trang"
+msgstr "Send events via background job to speed up page"
+
+#: admin/class-smkt-admin.php
+msgid "Batch size"
+msgstr "Batch size"
+
+#: admin/class-smkt-admin.php
+msgid "Số events xử lý mỗi lần chạy cron"
+msgstr "Number of events to process per cron run"
+
+#. Settings Page - Bot Detection
+#: admin/class-smkt-admin.php
+msgid "Chặn Bot"
+msgstr "Bot Blocking"
+
+#: admin/class-smkt-admin.php
+msgid "Bật chặn Bot"
+msgstr "Enable Bot Blocking"
+
+#: admin/class-smkt-admin.php
+msgid "Không gửi events từ bot/crawler"
+msgstr "Don't send events from bots/crawlers"
+
+#. Settings Page - Advanced Matching
+#: admin/class-smkt-admin.php
+msgid "Advanced Matching"
+msgstr "Advanced Matching"
+
+#: admin/class-smkt-admin.php
+msgid "Bật Advanced Matching"
+msgstr "Enable Advanced Matching"
+
+#: admin/class-smkt-admin.php
+msgid "Gửi thông tin người dùng (hashed) để cải thiện matching"
+msgstr "Send user info (hashed) to improve matching"
+
+#: admin/class-smkt-admin.php
+msgid "Các trường Advanced Matching"
+msgstr "Advanced Matching Fields"
+
+#: admin/class-smkt-admin.php
+msgid "Email (em)"
+msgstr "Email (em)"
+
+#: admin/class-smkt-admin.php
+msgid "Số điện thoại (ph)"
+msgstr "Phone Number (ph)"
+
+#: admin/class-smkt-admin.php
+msgid "Họ (fn)"
+msgstr "First Name (fn)"
+
+#: admin/class-smkt-admin.php
+msgid "Tên (ln)"
+msgstr "Last Name (ln)"
+
+#: admin/class-smkt-admin.php
+msgid "Thành phố (ct)"
+msgstr "City (ct)"
+
+#: admin/class-smkt-admin.php
+msgid "Tỉnh/Bang (st)"
+msgstr "State/Province (st)"
+
+#: admin/class-smkt-admin.php
+msgid "Mã bưu điện (zp)"
+msgstr "Zip Code (zp)"
+
+#: admin/class-smkt-admin.php
+msgid "Quốc gia (country)"
+msgstr "Country (country)"
+
+#: admin/class-smkt-admin.php
+msgid "External ID (external_id)"
+msgstr "External ID (external_id)"
+
+#: admin/class-smkt-admin.php
+msgid "Lưu cài đặt"
+msgstr "Save Settings"
+
+#: admin/class-smkt-admin.php
+msgid "Đã lưu cài đặt thành công!"
+msgstr "Settings saved successfully!"
+
+#. Report Page
+#: admin/class-smkt-admin.php
+msgid "Báo cáo Events"
+msgstr "Events Report"
+
+#: admin/class-smkt-admin.php
+msgid "Sự kiện"
+msgstr "Event"
+
+#: admin/class-smkt-admin.php
+msgid "Pixel"
+msgstr "Pixel"
+
+#: admin/class-smkt-admin.php
+msgid "CAPI"
+msgstr "CAPI"
+
+#: admin/class-smkt-admin.php
+msgid "Trạng thái"
+msgstr "Status"
+
+#: admin/class-smkt-admin.php
+msgid "Thời gian"
+msgstr "Time"
+
+#: admin/class-smkt-admin.php
+msgid "Thành công"
+msgstr "Success"
+
+#: admin/class-smkt-admin.php
+msgid "Thất bại"
+msgstr "Failed"
+
+#: admin/class-smkt-admin.php
+msgid "Đang chờ"
+msgstr "Pending"
+
+#: admin/class-smkt-admin.php
+msgid "Chưa có dữ liệu"
+msgstr "No data available"
+
+#: admin/class-smkt-admin.php
+msgid "Trang"
+msgstr "Page"
+
+#: admin/class-smkt-admin.php
+msgid "của"
+msgstr "of"
+
+#. Funnel Page
+#: admin/class-smkt-admin.php
+msgid "Phễu Chuyển đổi"
+msgstr "Conversion Funnel"
+
+#: admin/class-smkt-admin.php
+msgid "Bộ lọc"
+msgstr "Filters"
+
+#: admin/class-smkt-admin.php
+msgid "Từ ngày"
+msgstr "From date"
+
+#: admin/class-smkt-admin.php
+msgid "Đến ngày"
+msgstr "To date"
+
+#: admin/class-smkt-admin.php
+msgid "Sản phẩm"
+msgstr "Product"
+
+#: admin/class-smkt-admin.php
+msgid "Tìm sản phẩm..."
+msgstr "Search product..."
+
+#: admin/class-smkt-admin.php
+msgid "Tất cả sản phẩm"
+msgstr "All products"
+
+#: admin/class-smkt-admin.php
+msgid "Danh mục"
+msgstr "Category"
+
+#: admin/class-smkt-admin.php
+msgid "Tất cả danh mục"
+msgstr "All categories"
+
+#: admin/class-smkt-admin.php
+msgid "Áp dụng"
+msgstr "Apply"
+
+#: admin/class-smkt-admin.php
+msgid "Tổng quan"
+msgstr "Overview"
+
+#: admin/class-smkt-admin.php
+msgid "Tổng PageView"
+msgstr "Total PageView"
+
+#: admin/class-smkt-admin.php
+msgid "Tổng Purchase"
+msgstr "Total Purchase"
+
+#: admin/class-smkt-admin.php
+msgid "Tỷ lệ chuyển đổi"
+msgstr "Conversion Rate"
+
+#: admin/class-smkt-admin.php
+msgid "Sessions"
+msgstr "Sessions"
+
+#: admin/class-smkt-admin.php
+msgid "Biểu đồ Phễu"
+msgstr "Funnel Chart"
+
+#: admin/class-smkt-admin.php
+msgid "Chi tiết từng bước"
+msgstr "Step Details"
+
+#: admin/class-smkt-admin.php
+msgid "Bước"
+msgstr "Step"
+
+#: admin/class-smkt-admin.php
+msgid "Số lượng"
+msgstr "Count"
+
+#: admin/class-smkt-admin.php
+msgid "Tỷ lệ từ bước trước"
+msgstr "Rate from previous step"
+
+#: admin/class-smkt-admin.php
+msgid "Drop-off rate"
+msgstr "Drop-off rate"
+
+#: admin/class-smkt-admin.php
+msgid "PageView"
+msgstr "PageView"
+
+#: admin/class-smkt-admin.php
+msgid "ViewContent"
+msgstr "ViewContent"
+
+#: admin/class-smkt-admin.php
+msgid "AddToCart"
+msgstr "AddToCart"
+
+#: admin/class-smkt-admin.php
+msgid "InitiateCheckout"
+msgstr "InitiateCheckout"
+
+#: admin/class-smkt-admin.php
+msgid "Purchase"
+msgstr "Purchase"
+
+#. Test Event Page
+#: admin/class-smkt-admin.php
+msgid "Test Event"
+msgstr "Test Event"
+
+#: admin/class-smkt-admin.php
+msgid "Gửi Test Event"
+msgstr "Send Test Event"
+
+#: admin/class-smkt-admin.php
+msgid "Chọn loại event"
+msgstr "Select event type"
+
+#: admin/class-smkt-admin.php
+msgid "Gửi Event"
+msgstr "Send Event"
+
+#: admin/class-smkt-admin.php
+msgid "Kết quả"
+msgstr "Result"
+
+#: admin/class-smkt-admin.php
+msgid "Chưa có kết quả test"
+msgstr "No test result yet"
+
+#: admin/class-smkt-admin.php
+msgid "Event đã được gửi thành công!"
+msgstr "Event sent successfully!"
+
+#: admin/class-smkt-admin.php
+msgid "Gửi event thất bại!"
+msgstr "Failed to send event!"
+
+#. Connection Check
+#: admin/class-smkt-admin.php
+msgid "Kiểm tra kết nối"
+msgstr "Check Connection"
+
+#: admin/class-smkt-admin.php
+msgid "Kết nối thành công!"
+msgstr "Connection successful!"
+
+#: admin/class-smkt-admin.php
+msgid "Kết nối thất bại!"
+msgstr "Connection failed!"
+
+#: admin/class-smkt-admin.php
+msgid "Đang kiểm tra..."
+msgstr "Checking..."
+
+#. Intro Banner
+#: admin/class-smkt-admin.php
+msgid "Plugin được phát triển bởi"
+msgstr "Plugin developed by"
+
+#: admin/class-smkt-admin.php
+msgid "Chuyên gia Marketing & Automation"
+msgstr "Marketing & Automation Expert"
+
+#: admin/class-smkt-admin.php
+msgid "Xem thêm Plugin"
+msgstr "View More Plugins"
+
+#: admin/class-smkt-admin.php
+msgid "Mã giảm giá"
+msgstr "Discount Code"
+
+#. Dashboard Widget
+#: admin/class-smkt-admin.php
+msgid "Meta Tracking - Thống kê nhanh"
+msgstr "Meta Tracking - Quick Stats"
+
+#: admin/class-smkt-admin.php
+msgid "Hôm nay"
+msgstr "Today"
+
+#: admin/class-smkt-admin.php
+msgid "7 ngày qua"
+msgstr "Last 7 days"
+
+#: admin/class-smkt-admin.php
+msgid "30 ngày qua"
+msgstr "Last 30 days"
+
+#: admin/class-smkt-admin.php
+msgid "Xem chi tiết"
+msgstr "View details"
+
+#. Queue Status
+#: admin/class-smkt-admin.php
+msgid "Queue Status"
+msgstr "Queue Status"
+
+#: admin/class-smkt-admin.php
+msgid "Events trong queue"
+msgstr "Events in queue"
+
+#: admin/class-smkt-admin.php
+msgid "Xử lý queue ngay"
+msgstr "Process queue now"
+
+#: admin/class-smkt-admin.php
+msgid "Đã xử lý queue!"
+msgstr "Queue processed!"
+
+#. Error Messages
+#: admin/class-smkt-admin.php
+msgid "Lỗi: Thiếu Pixel ID"
+msgstr "Error: Missing Pixel ID"
+
+#: admin/class-smkt-admin.php
+msgid "Lỗi: Thiếu Access Token"
+msgstr "Error: Missing Access Token"
+
+#: admin/class-smkt-admin.php
+msgid "Có lỗi xảy ra!"
+msgstr "An error occurred!"
+
+#: admin/class-smkt-admin.php
+msgid "Vui lòng thử lại"
+msgstr "Please try again"
+
+#. JS Strings
+#: assets/js/admin.js
+msgid "Đang tải..."
+msgstr "Loading..."
+
+#: assets/js/admin.js
+msgid "Không tìm thấy kết quả"
+msgstr "No results found"
+
+#: assets/js/admin.js
+msgid "Vui lòng nhập ít nhất 2 ký tự"
+msgstr "Please enter at least 2 characters"
+
+#. General
+#: includes/
+msgid "Đã gửi"
+msgstr "Sent"
+
+#: includes/
+msgid "Chưa gửi"
+msgstr "Not sent"
+
+#: includes/
+msgid "Đang xử lý"
+msgstr "Processing"
+
+#: includes/
+msgid "Bật"
+msgstr "On"
+
+#: includes/
+msgid "Tắt"
+msgstr "Off"
+
+#: includes/
+msgid "Có"
+msgstr "Yes"
+
+#: includes/
+msgid "Không"
+msgstr "No"
+
+#: includes/
+msgid "Lưu"
+msgstr "Save"
+
+#: includes/
+msgid "Hủy"
+msgstr "Cancel"
+
+#: includes/
+msgid "Xóa"
+msgstr "Delete"
+
+#: includes/
+msgid "Sửa"
+msgstr "Edit"
+
+#: includes/
+msgid "Thêm"
+msgstr "Add"
+
+#. Order Meta Box
+#: admin/class-smkt-admin.php
+msgid "Meta Tracking Log"
+msgstr "Meta Tracking Log"
+
+#: admin/class-smkt-admin.php
+msgid "Chưa có sự kiện nào được gửi cho đơn hàng này."
+msgstr "No events have been sent for this order yet."
+
+#: admin/class-smkt-admin.php
+msgid "Xem báo cáo đầy đủ"
+msgstr "View full report"
